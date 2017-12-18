@@ -14,3 +14,16 @@ The quickest and most sure fire way to do so is with Dropbox.
 ![](https://i.imgur.com/TTPgxRa.png)
 
 5. Select "Create a link"
+![](https://i.imgur.com/C7VuK2w.png)
+
+6. Select "Copy Link"
+![](https://i.imgur.com/2YKFFwn.png)
+
+7. Paste the link into your browser. You should see a page like this
+![](https://i.imgur.com/C9G3fz5.png)
+
+8. Replace `www.dropbox.com` in the url with `dl.dropboxusercontent.com`. The new page should look like this.
+![](https://i.imgur.com/XHtB5fp.png)
+
+9. Paste it into the record etcher, and etch your record!
+![](https://i.imgur.com/kgHiExM.png)
