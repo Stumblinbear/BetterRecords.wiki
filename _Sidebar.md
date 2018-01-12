@@ -6,6 +6,7 @@
 - [Record Player](Record-Player)
 - [Frequency Tuner](Frequency-Tuner)
 - [Radio](Radio)
+- [Speaker](Speaker)
 - [Laser](Laser)
 - [Strobe Light](Strobe-Light)
 
